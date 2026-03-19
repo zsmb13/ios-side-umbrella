@@ -1,0 +1,9 @@
+[versions]
+kotlin = "2.3.20"
+
+[libraries]
+feature-a = { module = "com.example:feature-a", version = "1.0.0" }
+feature-b = { module = "com.example:feature-b", version = "1.0.0" }
+
+[plugins]
+kotlin-multiplatform = { id = "org.jetbrains.kotlin.multiplatform", version.ref = "kotlin" }

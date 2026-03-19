@@ -1,0 +1,12 @@
+# Gradle / Kotlin tooling
+.gradle/
+.kotlin/
+build/
+local.properties
+
+# IDE
+.idea/
+*.iml
+
+# macOS
+.DS_Store
