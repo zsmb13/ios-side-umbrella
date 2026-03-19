@@ -1,15 +1,13 @@
 import SwiftUI
-// import umbrella  // Uncomment after first `embedAndSignAppleFrameworkForXcode` run
+import umbrella
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, World!")
+        VStack(spacing: 16) {
+            Text(FeatureA.shared.hello())
+            Text(FeatureB.shared.hello())
         }
-        .padding()
+        .padding(24)
     }
 }
 

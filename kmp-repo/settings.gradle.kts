@@ -15,7 +15,6 @@ dependencyResolutionManagement {
 
 rootProject.name = "kmp-repo"
 
-include(":core")
 include(":feature-a")
 include(":feature-b")
 include(":android-app")
